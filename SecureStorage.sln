@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{849900A0-3278-41FC-B2FA-B21C95D3117D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecureStorage.Api", "src\SecureStorage.Api\SecureStorage.Api.csproj", "{D10CED67-405B-4D79-8EBA-F02CDD686EF0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecureStorage.Application", "src\SecureStorage.Application\SecureStorage.Application.csproj", "{C4E0E0D1-F539-4173-BAE0-A88FE755BF9D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecureStorage.Infrastructure", "src\SecureStorage.Infrastructure\SecureStorage.Infrastructure.csproj", "{6D428C8D-6217-49A2-98BA-0DE8E8F1D20A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D10CED67-405B-4D79-8EBA-F02CDD686EF0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D10CED67-405B-4D79-8EBA-F02CDD686EF0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D10CED67-405B-4D79-8EBA-F02CDD686EF0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D10CED67-405B-4D79-8EBA-F02CDD686EF0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C4E0E0D1-F539-4173-BAE0-A88FE755BF9D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C4E0E0D1-F539-4173-BAE0-A88FE755BF9D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C4E0E0D1-F539-4173-BAE0-A88FE755BF9D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C4E0E0D1-F539-4173-BAE0-A88FE755BF9D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6D428C8D-6217-49A2-98BA-0DE8E8F1D20A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D428C8D-6217-49A2-98BA-0DE8E8F1D20A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D428C8D-6217-49A2-98BA-0DE8E8F1D20A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D428C8D-6217-49A2-98BA-0DE8E8F1D20A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D10CED67-405B-4D79-8EBA-F02CDD686EF0} = {849900A0-3278-41FC-B2FA-B21C95D3117D}
+		{C4E0E0D1-F539-4173-BAE0-A88FE755BF9D} = {849900A0-3278-41FC-B2FA-B21C95D3117D}
+		{6D428C8D-6217-49A2-98BA-0DE8E8F1D20A} = {849900A0-3278-41FC-B2FA-B21C95D3117D}
+	EndGlobalSection
+EndGlobal

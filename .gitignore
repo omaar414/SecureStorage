@@ -1,0 +1,14 @@
+**/bin/
+**/obj/
+.vscode/
+.vs/
+.DS_Store
+
+# secrets
+.env
+*google-credentials*.json
+*.p12
+*.secrets.json
+
+# permite publicar solo el ejemplo
+!*.env.example
